@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slide Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-black text-white">
+  <!-- Hero -->
+  <section class="min-h-screen flex items-center justify-center text-center px-4">
+    <div>
+      <h1 class="text-5xl md:text-7xl font-bold mb-4">Slide Studio</h1>
+      <p class="text-xl md:text-2xl text-gray-300 mb-6">Звук, который говорит за тебя</p>
+      <a href="#contact" class="bg-green-500 hover:bg-green-600 text-black font-bold py-3 px-6 rounded-full transition">Записаться</a>
+    </div>
+  </section>
+
+  <!-- О нас -->
+  <section class="py-20 px-6 max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-4">О студии</h2>
+    <p class="text-gray-400 text-lg">Slide Studio — это современная студия звукозаписи, созданная для музыкантов, которые стремятся к безупречному звучанию. Мы помогаем артистам реализовать свои идеи с максимальной точностью и качеством.</p>
+  </section>
+
+  <!-- Услуги -->
+  <section class="py-20 px-6 bg-gray-900">
+    <h2 class="text-3xl font-bold text-center mb-12">Услуги</h2>
+    <div class="grid md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+      <div class="bg-gray-800 p-6 rounded-xl">
+        <h3 class="text-xl font-bold mb-2">Звукозапись</h3>
+        <p class="text-gray-400">Профессиональная запись вокала и инструментов в акустически подготовленном помещении.</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-xl">
+        <h3 class="text-xl font-bold mb-2">Сведение и мастеринг</h3>
+        <p class="text-gray-400">Доводим треки до индустриального уровня звучания.</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-xl">
+        <h3 class="text-xl font-bold mb-2">Аренда студии</h3>
+        <p class="text-gray-400">Вы можете арендовать студию для собственных проектов или репетиций.</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-xl">
+        <h3 class="text-xl font-bold mb-2">Сессионные музыканты</h3>
+        <p class="text-gray-400">Мы предоставим профессиональных исполнителей для записи в любом жанре.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Портфолио -->
+  <section class="py-20 px-6 text-center">
+    <h2 class="text-3xl font-bold mb-8">Портфолио</h2>
+    <div class="flex justify-center">
+      <iframe width="350" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/123456789&color=%23ff5500"></iframe>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section id="contact" class="py-20 px-6 bg-gray-900 text-center">
+    <h2 class="text-3xl font-bold mb-6">Контакты</h2>
+    <p class="mb-4 text-gray-400">г. Москва<br>Тел: +7 (999) 123-45-67<br>Email: slidestudio@example.com</p>
+    <div class="flex justify-center gap-4">
+      <a href="https://vk.com/slide.studio" class="text-green-400 hover:underline">VK</a>
+      <a href="https://t.me/slide_studio" class="text-green-400 hover:underline">Telegram</a>
+    </div>
+  </section>
+
+  <!-- Форма заявки -->
+  <section class="py-20 px-6 text-center">
+    <h2 class="text-3xl font-bold mb-4">Оставить заявку</h2>
+    <form class="max-w-md mx-auto space-y-4">
+      <input type="text" placeholder="Ваше имя" class="w-full px-4 py-2 rounded bg-gray-800 text-white placeholder-gray-400" required>
+      <input type="email" placeholder="Email или телефон" class="w-full px-4 py-2 rounded bg-gray-800 text-white placeholder-gray-400" required>
+      <textarea placeholder="Комментарий" class="w-full px-4 py-2 rounded bg-gray-800 text-white placeholder-gray-400"></textarea>
+      <button type="submit" class="bg-green-500 hover:bg-green-600 text-black font-bold py-3 px-6 rounded-full transition">Отправить</button>
+    </form>
+  </section>
+
+  <footer class="text-center py-6 text-gray-600 text-sm bg-black">© 2025 Slide Studio</footer>
+</body>
+</html>
